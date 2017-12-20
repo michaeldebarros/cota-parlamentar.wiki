@@ -1,0 +1,25 @@
+# Bem vindos à API da Cota Parlamentar.
+
+Esta API é um projeto bastante simples.  Trata-se uma aplicação que filtra registros contidos nos arquivos .csv referentes às despesas de deputados obtidos no site da [Câmara dos Deputados](http://www2.camara.leg.br/transparencia/cota-para-exercicio-da-atividade-parlamentar/dados-abertos-cota-parlamentar).
+Esta aplicação está hospedada em uma instância grátis do Heroku. Portanto, há limitações de tempo de uso a serem vista [aqui](https://www.heroku.com/pricing#dynos). A principal delas é que após 30 minutos de inatividade a aplicação "dorme" fazendo com que a primeira requisição após demora mais do que o usual.
+
+## Como usar
+
+Há 3 parâmetros a ser fornecidos na rota:
+
+
+## A Resposta
+O resultado é JSON contendo um array de objetos com as seguintes propriedades:
+
+{"nome",
+"numeroCarteiraDeputado",
+"estado",
+"partido",
+"tipoDespesa",
+"desricaoEspecifica",
+"fornecedor",
+"cnpjFornecedor",
+"data",
+"valor",
+"numeroRestituicao"}
+
