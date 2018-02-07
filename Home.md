@@ -5,7 +5,9 @@ Esta aplicação está hospedada em uma instância grátis do Heroku. Portanto, 
 
 ## Como usar
 
-Há 3 parâmetros a ser fornecidos na rota:
+Há 3 parâmetros a serem fornecidos na rota: /:ano/:nome_do_deputado/:tipo de despesa
+
+Os parâmetros devem ser fornecidos exatamente como aparecem nos menus disponíveis em **Exemplo de informações** na página [Cota Patronal API](https://cota-parlamentar.herokuapp.com/), incluindo espaços e pontos.
 
 
 ## A Resposta
