@@ -25,3 +25,6 @@ O resultado é JSON contendo um array de objetos com as seguintes propriedades:
 "valor",
 "numeroRestituicao"}
 
+## IMPORTANTE
+
+A aplicação está hospedada em uma instância gratuita do Heroku. De acordo com a [documentação](https://devcenter.heroku.com/articles/request-timeout) se a tarefa passada para a aplicação demorar mais do que 30 segundos, o servidor deles vai encaminhas responder com um status 503, e a resposta efetivamente dada pela aplicacão não será encaminhada. Esta é uma limitação da plataforma Heroku.  As alternativas a isso seriam a utilização dos dados em banco de dados ou a hospedagem eu outra plataforma. 
