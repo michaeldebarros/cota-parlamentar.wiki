@@ -6,7 +6,7 @@ Esta API é um projeto bastante simples.  Trata-se uma aplicação que filtra re
 
 Há 3 parâmetros a serem fornecidos na rota: /:ano/:nome_do_deputado/:tipo de despesa
 
-Os parâmetros devem ser fornecidos exatamente como aparecem nos menus disponíveis em **Exemplo de informações** na página [Cota Patronal](www.cotaparlamentar.com), incluindo espaços e pontos.
+Os parâmetros devem ser fornecidos exatamente como aparecem nos menus disponíveis em **Exemplo de informações** na página [Cota Parlamentar](www.cotaparlamentar.com), incluindo espaços e pontos.
 
 
 ## A Resposta
