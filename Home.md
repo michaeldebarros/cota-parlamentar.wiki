@@ -27,5 +27,5 @@ O resultado é JSON contendo um array de objetos com as seguintes propriedades:
 Caso a resposta não seja encontrada a aplicação retorna um "null".
 
 ## OBSERVAÇÃO
-Esta aplicação foi inicialmente escrita em Node. Porém, considerando que a tarefa era muito demorada, ele foi reescrita em Go.
+Esta aplicação foi inicialmente escrita em Node. Porém, considerando que a tarefa era muito demorada, ele foi reescrita em Go, presente [neste](https://github.com/michaeldebarros/cota-parlamentar-go) repositório.
 
